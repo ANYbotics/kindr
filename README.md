@@ -147,3 +147,7 @@ make
 ```
 
 Note that `USE_CMAKE` defaults to `true` if catkin is not installed.
+
+## Related projects
+
+* [wuzp](https://github.com/remod/wuzp): a C++20 library that adds compile-time checks for units, coordinate systems and points vs. vectors to Eigen, and whose rotations have the manifold operations of kindr ([comparison of the conventions](https://remod.github.io/wuzp/conventions/#comparison-with-kindr)).
